@@ -26,7 +26,7 @@ The intended audience includes anyone interested in moving faster into a future 
 <tr><td>2:56</td>	<td>So, you have a broader synonym? What is that exactly?</td>	<td>Ford</td>	<td>MarkLogic</td></tr>
 <tr><td>3:16</td>	<td>Schema.mitre.org: Lessons Learned from an Enterprise Knowledge Graph Initiative </td>	<td>Mary Parmelee</td>	<td>Mitre</td></tr>
 <tr><td>3:23</td>	<td>Discussion, identify lessons and open issues</td>	<td></td>	<td></td></tr>
-<tr><td>3:30</td>	<td>BREAK</td>	<td></td>	<td></td></tr>
+<tr><td>3:30</td>	<td align=center colspan=3>BREAK</td>	</tr>
 <tr><td>4:00</td>	<td>SPARQL Compositions</td>	<td>James Anderson</td>	<td></td></tr>
 <tr><td>4:07</td>	<td>Conceptual vs. Operational: A False Distinction? </td>	<td>Uschold/McComb</td>	<td>Semantic Arts </td></tr>
 <tr><td>4:27</td>	<td>Language Games in Financial Ontology Development – </td>	<td>Bennet</td>	<td></td></tr>
@@ -34,7 +34,7 @@ The intended audience includes anyone interested in moving faster into a future 
 <tr><td>4:41</td>	<td>Discussion, identify lessons and open issues</td>	<td></td>	<td></td></tr>
 <tr><td>4:55</td>	<td>Binary Instances – McComb</td>	<td>McComb</td>	<td>Semantic Arts </td></tr>
 <tr><td>5:15</td>	<td>Discussion, identify lessons and open issues, & conclusions</td>	<td></td>	<td></td></tr>
-<tr><td>5:30</td>	<td>CLOSE</td>	<td></td>	<td></td></tr>
+<tr><td>5:30</td>	<td align=center colspan=3>CLOSE</td>	</tr>
 </table>
 
 ## Previous editions of this workshop
