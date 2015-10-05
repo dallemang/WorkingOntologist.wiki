@@ -17,7 +17,9 @@ The intended audience includes anyone interested in moving faster into a future 
 * students interested in an industrial career after academia
 
 
-<table><tr><td>Time</td>	<td>Talk Title</td>	<td>Author</td>	<td>Affiliation</td></tr>
+<table>
+<tr><td colspan=4 align=center>First Session: 2:00 - 3:30</td></tr>
+<tr><td>Time</td>	<td>Talk Title</td>	<td>Author</td>	<td>Affiliation</td></tr>
 <tr><td>2:00</td>	<td align=center colspan=3>Introductions & Overview</td>	</tr>
 <tr><td>2:15</td>	<td>ezDI: semantic enhancements for health informatics</td>	<td>Goswami et al</td>	<td></td></tr>
 <tr><td>2:35</td>	<td>Semantic Tech for EHR Visualization – </td>	<td>Obrst et al</td>	<td>Mitre</td></tr>
@@ -27,6 +29,7 @@ The intended audience includes anyone interested in moving faster into a future 
 <tr><td>3:16</td>	<td>Schema.mitre.org: Lessons Learned from an Enterprise Knowledge Graph Initiative </td>	<td>Mary Parmelee</td>	<td>Mitre</td></tr>
 <tr><td>3:23</td>	<td>Discussion, identify lessons and open issues</td>	<td></td>	<td></td></tr>
 <tr><td>3:30</td>	<td align=center colspan=3>BREAK</td>	</tr>
+<tr><td colspan=4 align=center>Second Session: 4:00 - 5:30</td></tr>
 <tr><td>4:00</td>	<td>SPARQL Compositions</td>	<td>James Anderson</td>	<td></td></tr>
 <tr><td>4:07</td>	<td>Conceptual vs. Operational: A False Distinction? </td>	<td>Uschold/McComb</td>	<td>Semantic Arts </td></tr>
 <tr><td>4:27</td>	<td>Language Games in Financial Ontology Development – </td>	<td>Bennet</td>	<td></td></tr>
