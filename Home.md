@@ -16,7 +16,7 @@ The intended audience includes anyone interested in moving faster into a future 
 * academic researchers interested in knowing what the state of applied practice is, perhaps because they wish to start a spin-off company, or because they wish to do research in areas where it is sorely needed.
 * students interested in an industrial career after academia
 
-
+## Agenda
 <table>
 <tr><td colspan=4 align=center>First Session: 2:00 - 3:30</td></tr>
 <tr><td>2:00</td>	<td align=center colspan=3>Introductions & Overview</td>	</tr>
