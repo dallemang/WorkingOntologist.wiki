@@ -30,6 +30,7 @@ The intended audience includes anyone interested in moving faster into a future 
 <tr><td>3:23</td>	<td>Discussion, identify lessons and open issues</td>	<td></td>	<td></td></tr>
 <tr><td>3:30</td>	<td align=center colspan=3>BREAK</td>	</tr>
 <tr><td colspan=4 align=center>Second Session: 4:00 - 5:30</td></tr>
+<tr><td>Time</td>	<td>Talk Title</td>	<td>Author</td>	<td>Affiliation</td></tr>
 <tr><td>4:00</td>	<td>SPARQL Compositions</td>	<td>James Anderson</td>	<td></td></tr>
 <tr><td>4:07</td>	<td>Conceptual vs. Operational: A False Distinction? </td>	<td>Uschold/McComb</td>	<td>Semantic Arts </td></tr>
 <tr><td>4:27</td>	<td>Language Games in Financial Ontology Development – </td>	<td>Bennet</td>	<td></td></tr>
