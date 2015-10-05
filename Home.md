@@ -24,10 +24,10 @@ The intended audience includes anyone interested in moving faster into a future 
 <tr><td>2:15</td>	<td>ezDI: semantic enhancements for health informatics</td>	<td>Goswami et al</td>	<td></td></tr>
 <tr><td>2:35</td>	<td>Semantic Tech for EHR Visualization – </td>	<td>Obrst et al</td>	<td>Mitre</td></tr>
 <tr><td>2:42</td>	<td>Semantic Tech for Virtual Reality – Dragoni et al</td>	<td>Dragoni et al</td>	<td></td></tr>
-<tr><td>2:49</td>	<td>Discussion, identify lessons and open issues</td>	<td></td>	<td></td></tr>
+<tr><td>2:49</td>	<td align=center colspan=3>Discussion, identify lessons and open issues</td>	</tr>
 <tr><td>2:56</td>	<td>So, you have a broader synonym? What is that exactly?</td>	<td>Ford</td>	<td>MarkLogic</td></tr>
 <tr><td>3:16</td>	<td>Schema.mitre.org: Lessons Learned from an Enterprise Knowledge Graph Initiative </td>	<td>Mary Parmelee</td>	<td>Mitre</td></tr>
-<tr><td>3:23</td>	<td>Discussion, identify lessons and open issues</td>	<td></td>	<td></td></tr>
+<tr><td>3:23</td>	<td align=center colspan=3>Discussion, identify lessons and open issues</td>	</tr>
 <tr><td>3:30</td>	<td align=center colspan=3>BREAK</td>	</tr>
 <tr><td colspan=4 align=center>Second Session: 4:00 - 5:30</td></tr>
 <tr><td>Time</td>	<td>Talk Title</td>	<td>Author</td>	<td>Affiliation</td></tr>
