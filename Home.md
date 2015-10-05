@@ -33,8 +33,8 @@ The intended audience includes anyone interested in moving faster into a future 
 <tr><td>Time</td>	<td>Talk Title</td>	<td>Author</td>	<td>Affiliation</td></tr>
 <tr><td>4:00</td>	<td>SPARQL Compositions</td>	<td>James Anderson</td>	<td></td></tr>
 <tr><td>4:07</td>	<td>Conceptual vs. Operational: A False Distinction? </td>	<td>Uschold/McComb</td>	<td>Semantic Arts </td></tr>
-<tr><td>4:27</td>	<td>Language Games in Financial Ontology Development – </td>	<td>Bennet</td>	<td></td></tr>
-<tr><td>4:34</td>	<td>Ontology Design Patterns FIBO – </td>	<td>Bennett & Allemang</td>	<td></td></tr>
+<tr><td>4:27</td>	<td>Language Games in Financial Ontology Development – </td>	<td>Bennet</td>	<td>Hypercube</td></tr>
+<tr><td>4:34</td>	<td>Ontology Design Patterns FIBO – </td>	<td>Bennett & Allemang</td>	<td>eDM Council</td></tr>
 <tr><td>4:41</td>	<td>Discussion, identify lessons and open issues</td>	<td></td>	<td></td></tr>
 <tr><td>4:55</td>	<td>Binary Instances – McComb</td>	<td>McComb</td>	<td>Semantic Arts </td></tr>
 <tr><td>5:15</td>	<td>Discussion, identify lessons and open issues, & conclusions</td>	<td></td>	<td></td></tr>
