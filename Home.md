@@ -18,7 +18,7 @@ The intended audience includes anyone interested in moving faster into a future 
 
 
 <table><tr><td>Time</td>	<td>Talk Title</td>	<td>Author</td>	<td>Affiliation</td></tr>
-<tr><td>2:00</td>	<td>Introductions & Overview</td>	<td></td>	<td></td></tr>
+<tr><td>2:00</td>	<td span=3>Introductions & Overview</td>	</tr>
 <tr><td>2:15</td>	<td>ezDI: semantic enhancements for health informatics</td>	<td>Goswami et al</td>	<td></td></tr>
 <tr><td>2:35</td>	<td>Semantic Tech for EHR Visualization – </td>	<td>Obrst et al</td>	<td>Mitre</td></tr>
 <tr><td>2:42</td>	<td>Semantic Tech for Virtual Reality – Dragoni et al</td>	<td>Dragoni et al</td>	<td></td></tr>
